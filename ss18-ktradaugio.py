@@ -52,6 +52,7 @@ def update_quantity(inventory_list):
     for item in inventory_list:
         if item["id"] == id:
             flag = 1
+            break 
         else:
             flag = 0
     if flag == 1:
